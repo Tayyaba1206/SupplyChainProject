@@ -1,0 +1,15 @@
+Source,Destination,Product,Quantity,Cost
+Supplier A,Factory,Steel,1000,5000
+Supplier B,Factory,Plastic,500,2000
+Supplier C,Factory,Glass,300,1500
+Factory,Warehouse,Smartphone,1200,15000
+Warehouse,Distributor A,Smartphone,700,10000
+Warehouse,Distributor B,Smartphone,500,7000
+Distributor A,Retailer A,Smartphone,350,5000
+Distributor A,Retailer B,Smartphone,350,5000
+Distributor B,Retailer C,Smartphone,250,3500
+Distributor B,Retailer D,Smartphone,250,3500
+Retailer A,Customer,Smartphone,300,4500
+Retailer B,Customer,Smartphone,300,4500
+Retailer C,Customer,Smartphone,200,3000
+Retailer D,Customer,Smartphone,200,3000
